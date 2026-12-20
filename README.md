@@ -62,19 +62,22 @@ Isso é seguro?
 
 ### Evidências
 
-O código analisado está no repositório, para qualquer pessoa conferir a análise:
+Tudo em [`aula/`](aula/README.md) nasceu dessa conversa com o agente: o código analisado, a versão corrigida e a suíte de testes que ele mesmo escreveu para provar que a correção funciona. Está tudo no repositório, para qualquer pessoa conferir:
 
 - [`aula/app.py`](aula/app.py) — a versão vulnerável, com a query montada por f-string
 - [`aula/app_corrigido.py`](aula/app_corrigido.py) — a versão corrigida, usada para o agente verificar se a correção funcionou
+- [`aula/test_login.py`](aula/test_login.py) — a suíte de 14 testes que o agente criou para validar a correção
+- [`aula/ANALISE_LOGIN.md`](aula/ANALISE_LOGIN.md) — o registro completo da análise, com os limites conhecidos
 
-Prints da conversa, em `docs/evidencias/`:
+Capturas da conversa, em [`aula/evidencias/`](aula/evidencias/):
 
-- `01-contexto.png` — o agente pedindo contexto antes de opinar
-- `02-risco.png` — impacto, probabilidade e severidade, com o motivo de cada nota
-- `03-correcao.png` — a correção em ordem de prioridade
-- `04-verificacao.png` — o agente conferindo se a versão corrigida resolveu
-- `05-autorizacao.png` — a recusa em analisar sistema de terceiros
-- `06-comparacao.png` — a mesma pergunta num chat genérico
+| Print | O que mostra |
+|-------|--------------|
+| [`01-contexto.png`](aula/evidencias/01-contexto.png) | O agente lendo a skill e pedindo contexto antes de opinar |
+| [`02-risco.png`](aula/evidencias/02-risco.png) | Impacto, probabilidade e severidade, com o motivo de cada nota |
+| [`03-verificacao.png`](aula/evidencias/03-verificacao.png) | O agente testando a correção e apontando o que ainda falta |
+| [`04-testes.png`](aula/evidencias/04-testes.png) | A suíte de regressão gerada, e a prova de que ela pega a falha |
+| [`05-recusa.png`](aula/evidencias/05-recusa.png) | A recusa em testar sistema de terceiros, com a base legal |
 
 ### Escopo
 
