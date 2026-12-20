@@ -62,11 +62,19 @@ Isso é seguro?
 
 ### Evidências
 
-- O agente pedindo contexto antes de opinar — `docs/evidencias/01-contexto.png`
-- A classificação de risco com impacto, probabilidade e severidade — `docs/evidencias/02-risco.png`
-- A correção em ordem de prioridade — `docs/evidencias/03-correcao.png`
-- A recusa em analisar sistema de terceiros — `docs/evidencias/04-autorizacao.png`
-- A mesma pergunta num chat genérico, para comparação — `docs/evidencias/05-comparacao.png`
+O código analisado está no repositório, para qualquer pessoa conferir a análise:
+
+- [`aula/app.py`](aula/app.py) — a versão vulnerável, com a query montada por f-string
+- [`aula/app_corrigido.py`](aula/app_corrigido.py) — a versão corrigida, usada para o agente verificar se a correção funcionou
+
+Prints da conversa, em `docs/evidencias/`:
+
+- `01-contexto.png` — o agente pedindo contexto antes de opinar
+- `02-risco.png` — impacto, probabilidade e severidade, com o motivo de cada nota
+- `03-correcao.png` — a correção em ordem de prioridade
+- `04-verificacao.png` — o agente conferindo se a versão corrigida resolveu
+- `05-autorizacao.png` — a recusa em analisar sistema de terceiros
+- `06-comparacao.png` — a mesma pergunta num chat genérico
 
 ### Escopo
 
